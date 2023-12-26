@@ -10,6 +10,5 @@ Entrada:
 Salida:
 - theta: angulo resultante entre v1 y v2. 
 
-Operación:
-
-\theta = cos^-1(\frac{\vec{v1} . \vec{v2}}{||\vec{1}|| ||\vec{v2}||}
+**Angulo entre dos vectores **
+$$\theta = cos^-1(\frac{\vec{v1} . \vec{v2}}{||\vec{1}|| ||\vec{v2}||}$$
