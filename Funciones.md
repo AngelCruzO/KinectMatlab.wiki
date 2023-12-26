@@ -9,7 +9,7 @@ Entrada:
 Salida:
 - theta: angulo resultante entre v1 y v2. 
 
-$$\theta = cos^{-1}(\frac{\vec{v1}\cdot\vec{v2}}{||\vec{1}|| ||\vec{v2}||})$$
+$$\theta = cos^{-1}(\frac{\vec{v1}\cdot\vec{v2}}{||\vec{v1}|| ||\vec{v2}||})$$
 
 # graficarArticulaciones
 
