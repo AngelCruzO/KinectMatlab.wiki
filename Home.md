@@ -6,7 +6,7 @@ Este proyecto se realizo como trabajo recepcional para titulación en la Univers
 
 A continución se proporciona la documentación asociada al proyecto:
 
-- [Analisis de requisitos](/documentacion/ApendiceA.pdf)
+- [Analisis de requisitos](https://github.com/AngelCruzO/KinectMatlab/blob/main/Original.m)
 - Diseño de Software
 - Diseño de UI (basico)
 - Implementación
