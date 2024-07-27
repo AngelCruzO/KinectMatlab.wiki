@@ -12,7 +12,6 @@ Salida:
 $$\theta = cos^{-1}(\frac{\vec{v1}\cdot\vec{v2}}{||\vec{v1}|| ||\vec{v2}||})$$
 
 # graficarArticulaciones
-
 Grafica las coordenadas (x,y) para una articulación, considerando los lados izquierdo y derecho.
 
 Entrada:
@@ -27,7 +26,7 @@ Entrada:
 - nBodies: numero de cuerpos captados.
 - skeletonJoints: matriz que contiene las coordenadas para cada articulación.
 
-# graficarEsqueleto
+# calcularCinematicaDirecta
 
 Calcula la posición del marco de referencia para ambos pies, mediante ecuaciones obtenidas por cinematica directa.
 
